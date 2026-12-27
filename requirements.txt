@@ -9,3 +9,4 @@ cryptography
 tzdata
 pytest
 pytest-asyncio
+google-genai==3.12.0

@@ -18,3 +18,26 @@ frontend/dist/
 *.log
 .DS_Store
 eval/data/sample_conversations.jsonl
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Local backups and temporary files
+*.backup
+*.before-notion
+backup/
+gemini_review_bundle/
+gemini_review_bundle.zip
+tms-client-review/
+apply_eval_routes_fixes.py

@@ -4,7 +4,7 @@ from decimal import Decimal
 from dotenv import load_dotenv
 from sqlalchemy import select
 
-from backend.database import Base, engine, SessionLocal
+from backend.database import SessionLocal
 from backend.models import Tenant, Shipment, NdrEvent
 from backend.tms_client import TMSClient
 
@@ -17,7 +17,7 @@ def sync_ndr():
     if not tenant_id:
         raise RuntimeError("TMS_TENANT_ID missing in .env")
 
-    Base.metadata.create_all(bind=engine)
+
 
     client = TMSClient()
     total_saved = 0
